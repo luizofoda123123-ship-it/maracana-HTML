@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Aqui é o nome da guia/aba</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>Título é alguma coisa</h1>
+        <p>Isso é um parágrafo</p>
+        <i>O Estádio do Maracanã é um dos estádios de futebol mais famosos do mundo, localizado no Rio de Janeiro.
+
+Ele foi inaugurado em 1950 para a Copa do Mundo FIFA de 1950, sendo palco da final entre Brasil e Uruguai, conhecida como “Maracanaço”. Na época, recebeu quase 200 mil pessoas, tornando-se um dos maiores públicos da história do futebol.
+
+Ao longo dos anos, o Maracanã foi palco de grandes jogos, títulos importantes e atuações de jogadores lendários como Pelé e Zico.
+
+O estádio passou por várias reformas, especialmente para a Copa do Mundo FIFA de 2014 e os Jogos Olímpicos Rio 2016, modernizando sua estrutura.
+
+Hoje, o Maracanã continua sendo um símbolo do futebol brasileiro e um dos estádios mais icônicos do planeta.</i>
+        <strong>sasasasasasas</strong>
+        <h2>Isso é um subtítulo menor</h2>
+        <ul>
+            <li>1 elemento da lista</li>
+            <li>2 elemento da lista</li>
+        </ul>
+
+
+    
+    <iframe src="https://www.google.com/maps/embed?pb=!3m2!1sen!2sbr!4v1775085434930!5m2!1sen!2sbr!6m8!1m7!1skN2VutMAaOLmCzMR9gHWrg!2m2!1d-22.91336693601425!2d-43.23014658708868!3f171.07288293445333!4f-14.22207721944973!5f0.7820865974627469" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <img src="https://media.tenor.com/ABSA7YeoBi8AAAAi/pode-não-man-pode-nao-man.gif" />
+    </body>
+</html>
+
+
